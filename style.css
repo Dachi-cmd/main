@@ -46,3 +46,30 @@ body {
     transform: scale(1.5);
     transition: 1s;
 }
+
+.footer {
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: auto;
+}
+
+.footer .text {
+    font-size: 1rem;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.footer .text:hover {
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
